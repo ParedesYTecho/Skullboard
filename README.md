@@ -42,7 +42,7 @@ Alguien reacciona con 💀 a un mensaje. Si el recuento alcanza el umbral que ha
     <td width="33%" valign="top"><img src="assets/icon-ajustes.svg" width="44" alt=""><br><b>Configuración propia</b><br><sub>Canal, umbral, prefijo y canales ignorados, servidor por servidor. También si las copias siguen las ediciones y los borrados del original.</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><img src="assets/icon-avisos.svg" width="44" alt=""><br><b>Aviso al autor</b><br><sub>Mensaje directo cuando su mensaje se destaca. Cada uno elige en el panel si lo quiere siempre, solo al batir el récord o nunca.</sub></td>
+    <td width="33%" valign="top"><img src="assets/icon-avisos.svg" width="44" alt=""><br><b>Aviso al autor</b><br><sub>Mensaje directo cuando su mensaje se destaca. Se activa o desactiva con <code>/notify</code>, y en el panel también se puede pedir solo al batir el récord.</sub></td>
     <td width="33%" valign="top"><img src="assets/icon-dashboard.svg" width="44" alt=""><br><b>Dashboard web</b><br><sub>Rankings, estadísticas, logros y un destacado de un día como hoy. Si administras el servidor, también puedes cambiar los ajustes.</sub></td>
     <td width="33%" valign="top"><img src="assets/icon-comandos.svg" width="44" alt=""><br><b>26 comandos de barra</b><br><sub>La lista completa está en <a href="https://skullboard.vercel.app/#comandos">la web</a>.</sub></td>
   </tr>

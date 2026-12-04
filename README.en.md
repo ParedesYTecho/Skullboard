@@ -44,7 +44,7 @@ Someone reacts to a message with 💀. If the count reaches the threshold the se
     <td width="33%" valign="top"><img src="assets/icon-ajustes.svg" width="44" alt=""><br><b>Per-server settings</b><br><sub>Channel, threshold, prefix and ignored channels, server by server. Servers can also choose whether copies follow edits and deletions of the original.</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><img src="assets/icon-avisos.svg" width="44" alt=""><br><b>Author notice</b><br><sub>Direct message when their message enters the board. Each member chooses in the dashboard: always, only when they beat the record, or never.</sub></td>
+    <td width="33%" valign="top"><img src="assets/icon-avisos.svg" width="44" alt=""><br><b>Author notice</b><br><sub>Direct message when their message enters the board. Turn it on or off with <code>/notify</code>; the dashboard can also limit it to new records.</sub></td>
     <td width="33%" valign="top"><img src="assets/icon-dashboard.svg" width="44" alt=""><br><b>Web dashboard</b><br><sub>Leaderboards, statistics, achievements and an on-this-day highlight. Server admins can also change settings.</sub></td>
     <td width="33%" valign="top"><img src="assets/icon-comandos.svg" width="44" alt=""><br><b>26 slash commands</b><br><sub>The full list is on <a href="https://skullboard.vercel.app/#comandos">the website</a>.</sub></td>
   </tr>
