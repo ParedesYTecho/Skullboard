@@ -42,8 +42,8 @@ Alguien reacciona con 💀 a un mensaje. Si el recuento alcanza el umbral que ha
     <td width="33%" valign="top"><img src="assets/icon-ajustes.svg" width="44" alt=""><br><b>Configuración propia</b><br><sub>Canal, umbral, prefijo y canales ignorados, servidor por servidor. También si las copias siguen las ediciones y los borrados del original.</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><img src="assets/icon-avisos.svg" width="44" alt=""><br><b>Aviso al autor</b><br><sub>Mensaje directo cuando su mensaje se destaca. Se desactiva con <code>/notify</code>.</sub></td>
-    <td width="33%" valign="top"><img src="assets/icon-dashboard.svg" width="44" alt=""><br><b>Dashboard web</b><br><sub>Consulta rankings y destacados al azar. Si administras el servidor, también puedes cambiar los ajustes.</sub></td>
+    <td width="33%" valign="top"><img src="assets/icon-avisos.svg" width="44" alt=""><br><b>Aviso al autor</b><br><sub>Mensaje directo cuando su mensaje se destaca. Cada uno elige en el panel si lo quiere siempre, solo al batir el récord o nunca.</sub></td>
+    <td width="33%" valign="top"><img src="assets/icon-dashboard.svg" width="44" alt=""><br><b>Dashboard web</b><br><sub>Rankings, estadísticas, logros y un destacado de un día como hoy. Si administras el servidor, también puedes cambiar los ajustes.</sub></td>
     <td width="33%" valign="top"><img src="assets/icon-comandos.svg" width="44" alt=""><br><b>26 comandos de barra</b><br><sub>La lista completa está en <a href="https://skullboard.vercel.app/#comandos">la web</a>.</sub></td>
   </tr>
 </table>
@@ -102,10 +102,11 @@ En el formulario de contacto de la [web](https://skullboard.vercel.app/#contacto
 
 ## Recorrido
 
-<img src="assets/historia.svg" alt="Línea de tiempo con los hitos del proyecto entre mayo de 2025 y noviembre de 2026" width="100%">
+<img src="assets/historia.svg" alt="Línea de tiempo con los hitos del proyecto entre mayo de 2025 y diciembre de 2026" width="100%">
 
 ## Novedades
 
+- `v1.13` (2 dic 2026): `/vote`, comandos con prefijo para todo, un destacado de un día como hoy y el podio del mes en el panel.
 - `v1.12` (8 nov 2026): logros y roles por calaveras, `/perfil` y `/logros`, y la web en español e inglés.
 - `v1.11` (4 nov 2026): estadísticas de cada servidor en el panel y `/setup` con configuración completa y ajustes rápidos.
 - `v1.10` (31 oct 2026): configuración guiada con `/setup`, ajustes de ediciones y borrados, y el bot en Frankfurt.
