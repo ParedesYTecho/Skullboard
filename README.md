@@ -50,7 +50,7 @@ Alguien reacciona con 💀 a un mensaje. Si el recuento alcanza el umbral que ha
 
 Cada servidor puede activar logros por calaveras: escalones propios, roles opcionales y un top mensual. `/perfil` y `/logros` muestran el progreso de cada miembro. La web está en español e inglés y el bot responde en el idioma del servidor.
 
-SkullBoard guarda identificadores y contadores. No guarda el texto de los mensajes. Los detalles están en la [política de privacidad](https://skullboard.vercel.app/privacy).
+La base de datos de destacados guarda identificadores y recuentos de calaveras. El panel puede mostrar una vista previa del mensaje desde Discord. Los detalles están en la [política de privacidad](https://skullboard.vercel.app/privacy).
 
 Si quieres apoyar SkullBoard, usa `/vote` en Discord o [vota en Top.gg](https://top.gg/bot/1367463352774955059/vote).
 
@@ -85,7 +85,7 @@ Ver canales, enviar mensajes (también en hilos), insertar enlaces, adjuntar arc
 <details>
 <summary>¿Guarda mis mensajes?</summary>
 
-No. Guarda identificadores de servidor, canal, mensaje y autor, el recuento de calaveras y la configuración del servidor. El texto de los mensajes se queda en Discord. Más detalles en la [política de privacidad](https://skullboard.vercel.app/privacy).
+No. Guarda identificadores de servidor, canal, mensaje y autor, el recuento de calaveras y la configuración del servidor. El panel puede consultar el texto y la imagen en Discord para una vista previa temporal si tienes acceso al historial del canal. Más detalles en la [política de privacidad](https://skullboard.vercel.app/privacy).
 </details>
 
 <details>
@@ -122,7 +122,7 @@ Un bot que reacciona a eventos parece sencillo hasta que veinte personas reaccio
 
 - Ráfagas de reacciones. Cada mensaje tiene un temporizador de dos segundos que se reinicia con cada reacción, y un lock que impide dos comprobaciones simultáneas. Veinte reacciones seguidas producen una sola comprobación.
 - Límites de Discord. Las operaciones masivas, como reconciliar un canal de destacados entero con `/resync`, pasan por un limitador global de 8 peticiones por segundo para todo el proceso, así que lanzarlas en varios servidores a la vez no agota el cupo del bot.
-- Sesiones del dashboard. El navegador recibe una cookie opaca. Los tokens de Discord se cifran en el servidor y nunca llegan al cliente. El `state` de OAuth se guarda como HMAC y solo sirve una vez.
+- Sesiones del dashboard. El navegador recibe una cookie de sesión opaca. Puedes elegir que dure hasta 30 días en ese dispositivo. Los tokens de Discord se cifran en el servidor y nunca llegan al cliente. El `state` de OAuth se guarda como HMAC y solo sirve una vez.
 - Base de datos cerrada por defecto. Las tablas tienen RLS sin políticas públicas. Solo el backend puede leerlas.
 - Pruebas. Hay comprobaciones estáticas, pruebas de autenticación y un entorno local que ejecuta el backend real con Discord y la base de datos simulados, detrás de un proxy equivalente al de producción. Un navegador real recorre el login, los ajustes y el cierre de sesión.
 - Consultas del panel. Con la caché fría, el ranking recupera los perfiles de Discord en paralelo. El destacado al azar lee el mensaje original y, si no puede leerlo, usa su copia del canal de destacados.

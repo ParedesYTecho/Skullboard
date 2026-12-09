@@ -44,7 +44,7 @@ El dashboard permite consultar rankings y, a los administradores, cambiar la con
 
 ### Los tokens de Discord no llegan al navegador
 
-Tras el login, el cliente recibe una cookie opaca (`__Host-` en producción, con `HttpOnly`, `Secure` y `SameSite=Lax`). El servidor guarda los tokens cifrados con Fernet, indexados por un HMAC del identificador de sesión. La versión inicial guardaba las sesiones en memoria del proceso, lo que se perdía en cada reinicio y no escalaba a más de un worker. Pasarlas a la base de datos obligó a resolver la renovación de tokens: dos peticiones simultáneas podían renovar la misma sesión. Una reserva condicional en la propia fila actúa como lock distribuido y evita esa carrera. Un logout posterior nunca recrea la sesión.
+Tras el login, el cliente recibe una cookie opaca (`__Host-` en producción, con `HttpOnly`, `Secure` y `SameSite=Lax`). Por defecto dura la sesión del navegador. «Mantener la sesión» permite recordarla hasta 30 días. El servidor guarda los tokens cifrados con Fernet, indexados por un HMAC del identificador de sesión. La versión inicial guardaba las sesiones en memoria del proceso, lo que se perdía en cada reinicio y no escalaba a más de un worker. Pasarlas a la base de datos obligó a resolver la renovación de tokens: dos peticiones simultáneas podían renovar la misma sesión. Una reserva condicional en la propia fila actúa como lock distribuido y evita esa carrera. Un logout posterior nunca recrea la sesión.
 
 ### El `state` de OAuth es de un solo uso
 
