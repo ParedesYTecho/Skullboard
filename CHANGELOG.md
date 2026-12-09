@@ -19,6 +19,10 @@ El 25 de octubre de 2026 las versiones se renumeraron para coincidir con las de 
 
 </details>
 
+## Privacidad del panel
+
+El acceso persistente es opcional. Para mostrar texto e imagen en el destacado aleatorio, el panel comprueba el historial del canal de origen o del tablón. La política explica el alcance de `/reset`, los reportes con captura y las copias de seguridad.
+
 ## v1.13 · 2 de diciembre de 2026
 `/vote` abre la página de votación de SkullBoard en Top.gg y todos los comandos de barra tienen versión con prefijo, como `sk!setup` o `sk!vote`. El perfil de un miembro se abre desde el menú de Discord (clic derecho › Aplicaciones). Los destacados indican a quién responde el mensaje y muestran hasta 10 imágenes; las marcadas como spoiler no se publican. En el panel, la pestaña Ranking muestra un destacado de esta misma fecha en meses anteriores y el podio de calaveras del mes; Estadísticas compara la última semana y el último mes con el periodo anterior; `Ctrl`+`K` salta a cualquier servidor, pestaña o ajuste. Cada miembro elige si recibe un aviso por cada destacado suyo, solo cuando bate el récord del servidor o ninguno. Las respuestas del bot (`/top`, `/stats`, `/help`, `/setup` y el resto) se ven como tarjetas con el mismo diseño que `/perfil`: el podio de `/top` cita un fragmento de cada mensaje y `/help` muestra el prefijo del servidor. `/topmonth` y `/topyear` vuelven a funcionar cuando hay destacados en el periodo.
 

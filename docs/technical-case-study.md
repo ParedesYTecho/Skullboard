@@ -44,7 +44,7 @@ The dashboard lets users browse rankings and, for administrators, change setting
 
 ### Discord tokens never reach the browser
 
-After login the client gets an opaque cookie (`__Host-` in production, with `HttpOnly`, `Secure` and `SameSite=Lax`). The server stores the tokens encrypted with Fernet, keyed by an HMAC of the session identifier. The first version kept sessions in process memory, which were lost on every restart and could not scale past one worker. Moving them to the database forced me to solve token renewal: two simultaneous requests could renew the same session. A conditional reservation on the row itself works as a distributed lock and removes that race. A later logout never recreates the session.
+After login the client gets an opaque cookie (`__Host-` in production, with `HttpOnly`, `Secure` and `SameSite=Lax`). By default the cookie lasts for the browser session. Selecting “Keep me signed in” lets it last up to 30 days. The server stores the tokens encrypted with Fernet, keyed by an HMAC of the session identifier. The first version kept sessions in process memory, which were lost on every restart and could not scale past one worker. Moving them to the database forced me to solve token renewal: two simultaneous requests could renew the same session. A conditional reservation on the row itself works as a distributed lock and removes that race. A later logout never recreates the session.
 
 ### The OAuth `state` is single-use
 

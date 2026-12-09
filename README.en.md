@@ -52,7 +52,7 @@ Someone reacts to a message with 💀. If the count reaches the threshold the se
 
 Each server can turn on skull achievements: its own tiers, optional roles and a monthly top. `/perfil` and `/logros` show each member's progress.
 
-SkullBoard stores identifiers and counters. It does not store message text. Details are in the [privacy policy](https://skullboard.vercel.app/privacy) (Spanish).
+The highlights database stores identifiers and skull counts. The dashboard can show a preview of the message from Discord. Details are in the [privacy policy](https://skullboard.vercel.app/privacy).
 
 To support SkullBoard, use `/vote` in Discord or [vote on Top.gg](https://top.gg/bot/1367463352774955059/vote).
 
@@ -87,7 +87,7 @@ View channels, send messages (including in threads), embed links, attach files, 
 <details>
 <summary>Does it store my messages?</summary>
 
-No. It stores server, channel, message and author identifiers, the skull count and the server's settings. Message text stays on Discord. More in the [privacy policy](https://skullboard.vercel.app/privacy) (Spanish).
+No. It stores server, channel, message and author identifiers, the skull count and the server's settings. The dashboard can retrieve text and an image from Discord for a temporary preview if you can read the channel’s history. More in the [privacy policy](https://skullboard.vercel.app/privacy).
 </details>
 
 <details>
@@ -125,7 +125,7 @@ An event-driven bot looks simple until twenty people react to the same message w
 
 - Reaction bursts. Each message has a two-second timer that restarts with every reaction, plus a lock that prevents two checks from overlapping. Twenty reactions in a row produce one check.
 - Discord rate limits. Bulk operations such as reconciling a whole board with `/resync` go through a global limiter of 8 requests per second for the whole process, so running them on several servers at once does not exhaust the bot's quota.
-- Dashboard sessions. The browser gets an opaque cookie. Discord tokens are encrypted on the server and never reach the client. The OAuth `state` is stored as an HMAC and works only once.
+- Dashboard sessions. The browser gets an opaque session cookie. You can choose to keep it for up to 30 days on that device. Discord tokens are encrypted on the server and never reach the client. The OAuth `state` is stored as an HMAC and works only once.
 - Closed-by-default database. Tables have row-level security with no public policies. Only the backend can read them.
 - Testing. Static checks, authentication tests, and a local environment that runs the real backend with simulated Discord and database behind a proxy that mirrors production. A real browser walks through login, settings and logout.
 - Dashboard queries. With a cold cache, the ranking fetches Discord profiles in parallel. The random highlight reads the original message and, if it cannot, uses its copy in the highlights channel.
