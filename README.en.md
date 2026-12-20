@@ -110,6 +110,7 @@ Use the contact form on the [website](https://skullboard.vercel.app/#contacto).
 
 ## What's new
 
+- `v1.14` (20 Dec 2026): searchable command guide, board review progress and safer imports.
 - `v1.13` (2 Dec 2026): `/vote`, prefix versions of every command, an on-this-day highlight and the month's podium in the dashboard.
 - `v1.12` (8 Nov 2026): skull achievements with roles, `/perfil` and `/logros`, and the website in English and Spanish.
 - `v1.11` (4 Nov 2026): per-server statistics in the dashboard, and `/setup` with a full walkthrough and quick settings.

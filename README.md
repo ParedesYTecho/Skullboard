@@ -108,6 +108,7 @@ En el formulario de contacto de la [web](https://skullboard.vercel.app/#contacto
 
 ## Novedades
 
+- `v1.14` (20 dic 2026): guía de comandos con buscador, revisión del tablero con progreso e importación más segura.
 - `v1.13` (2 dic 2026): `/vote`, comandos con prefijo para todo, un destacado de un día como hoy y el podio del mes en el panel.
 - `v1.12` (8 nov 2026): logros y roles por calaveras, `/perfil` y `/logros`, y la web en español e inglés.
 - `v1.11` (4 nov 2026): estadísticas de cada servidor en el panel y `/setup` con configuración completa y ajustes rápidos.
