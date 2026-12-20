@@ -2,6 +2,10 @@
 
 Resumen de las versiones de SkullBoard. El historial completo, con más detalle, está en la [web](https://skullboard.vercel.app/cambios).
 
+## En preparación
+
+La guía de comandos tiene una página propia. El panel distingue una revisión parcial de una terminada y permite consultar de nuevo el resultado sin repetir la operación. La importación se detiene si no puede leer todo el historial.
+
 <details>
 <summary>Numeración de versiones</summary>
 

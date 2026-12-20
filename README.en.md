@@ -46,7 +46,7 @@ Someone reacts to a message with 💀. If the count reaches the threshold the se
   <tr>
     <td width="33%" valign="top"><img src="assets/icon-avisos.svg" width="44" alt=""><br><b>Author notice</b><br><sub>Direct message when their message enters the board. Turn it on or off with <code>/notify</code>; the dashboard can also limit it to new records.</sub></td>
     <td width="33%" valign="top"><img src="assets/icon-dashboard.svg" width="44" alt=""><br><b>Web dashboard</b><br><sub>Leaderboards, statistics, achievements and an on-this-day highlight. Server admins can also change settings.</sub></td>
-    <td width="33%" valign="top"><img src="assets/icon-comandos.svg" width="44" alt=""><br><b>26 slash commands</b><br><sub>The full list is on <a href="https://skullboard.vercel.app/#comandos">the website</a>.</sub></td>
+    <td width="33%" valign="top"><img src="assets/icon-comandos.svg" width="44" alt=""><br><b>26 slash commands</b><br><sub>The full list is on <a href="https://skullboard.vercel.app/comandos">the website</a>.</sub></td>
   </tr>
 </table>
 
@@ -75,6 +75,8 @@ Screenshots use demo data. Left: a server's ranking. Right: the settings page, v
 If you would rather not type commands, `/setup` opens a guided panel with menus and buttons: channel, ignored channels, minimum skulls, auto-pin, and what happens on edits and deletions.
 
 That is all it needs. `/setup_pin`, `/ignore` and `/prefix` are optional, and everything can also be changed from the [dashboard](https://skullboard.vercel.app/dashboard).
+
+A message from a private channel can appear on a public board if it gets enough skulls. Use `/ignore` or add the channel to **Ignored channels** in the dashboard to exclude it. Existing copies stay on the board.
 
 ## FAQ
 
