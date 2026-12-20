@@ -30,7 +30,7 @@ La configuración de cada servidor, el prefijo, los canales ignorados y el réco
 
 <img src="../assets/resync.svg" alt="Pasos de /resync: lock del servidor, recorrer el canal, agrupar copias y, según exista o no el original, corregir el recuento o borrar las copias" width="100%">
 
-Un canal que copia mensajes acumula inconsistencias: duplicados por reintentos, copias de mensajes que ya no existen y recuentos desfasados. Para repararlo, `/resync` recorre el canal de destacados y extrae de cada copia el enlace al mensaje original. Agrupa las copias por original, conserva la más reciente y borra el resto. Después consulta el mensaje original: si ya no existe, elimina sus copias y su registro, y si existe, corrige el recuento.
+Para corregir recuentos y detectar duplicados, `/resync` agrupa las copias por mensaje original. Si falta parte del historial, deja las copias intactas. Si el historial está completo, comprueba el original y la referencia guardada antes de retirar duplicados. Solo retira copias de un original eliminado si Discord confirma el borrado y el servidor tiene activa esa opción. Los canales ignorados quedan fuera de la revisión.
 
 Esa operación hace muchas llamadas a Discord, y varios servidores pueden lanzarla a la vez. Por eso comparten un limitador global de 8 peticiones por segundo, bastante por debajo del límite global de la API. El lock por servidor evita además que dos reconciliaciones del mismo canal compitan entre sí.
 

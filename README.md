@@ -44,7 +44,7 @@ Alguien reacciona con 💀 a un mensaje. Si el recuento alcanza el umbral que ha
   <tr>
     <td width="33%" valign="top"><img src="assets/icon-avisos.svg" width="44" alt=""><br><b>Aviso al autor</b><br><sub>Mensaje directo cuando su mensaje se destaca. Se activa o desactiva con <code>/notify</code>, y en el panel también se puede pedir solo al batir el récord.</sub></td>
     <td width="33%" valign="top"><img src="assets/icon-dashboard.svg" width="44" alt=""><br><b>Dashboard web</b><br><sub>Rankings, estadísticas, logros y un destacado de un día como hoy. Si administras el servidor, también puedes cambiar los ajustes.</sub></td>
-    <td width="33%" valign="top"><img src="assets/icon-comandos.svg" width="44" alt=""><br><b>26 comandos de barra</b><br><sub>La lista completa está en <a href="https://skullboard.vercel.app/#comandos">la web</a>.</sub></td>
+    <td width="33%" valign="top"><img src="assets/icon-comandos.svg" width="44" alt=""><br><b>26 comandos de barra</b><br><sub>La lista completa está en <a href="https://skullboard.vercel.app/es/comandos">la web</a>.</sub></td>
   </tr>
 </table>
 
@@ -73,6 +73,8 @@ Capturas con datos de demostración. A la izquierda, el ranking de un servidor. 
 Si prefieres no escribir comandos, `/setup` abre un asistente con menús y botones: canal, canales ignorados, mínimo de calaveras, fijado automático y qué pasa con las ediciones y los borrados.
 
 Con eso ya funciona. `/setup_pin`, `/ignore` y `/prefix` son opcionales, y todo se puede cambiar también desde el [dashboard](https://skullboard.vercel.app/dashboard).
+
+Un mensaje de un canal privado puede acabar en un tablero público si reúne suficientes calaveras. Usa `/ignore` o añade el canal a **Canales ignorados** en el panel para excluirlo. Las copias anteriores se conservan.
 
 ## Preguntas frecuentes
 
@@ -106,6 +108,7 @@ En el formulario de contacto de la [web](https://skullboard.vercel.app/#contacto
 
 ## Novedades
 
+- `v1.14` (20 dic 2026): guía de comandos con buscador, revisión del tablero con progreso e importación más segura.
 - `v1.13` (2 dic 2026): `/vote`, comandos con prefijo para todo, un destacado de un día como hoy y el podio del mes en el panel.
 - `v1.12` (8 nov 2026): logros y roles por calaveras, `/perfil` y `/logros`, y la web en español e inglés.
 - `v1.11` (4 nov 2026): estadísticas de cada servidor en el panel y `/setup` con configuración completa y ajustes rápidos.

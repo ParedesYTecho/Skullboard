@@ -30,7 +30,7 @@ Each server's settings, prefix, ignored channels and record are kept in caches t
 
 <img src="../assets/resync.svg" alt="Steps of /resync: server lock, walk the channel, group copies, then fix the count or delete the copies depending on whether the original still exists" width="100%">
 
-A board that copies messages accumulates inconsistencies: duplicates from retries, copies of messages that no longer exist, and stale counts. To repair it, `/resync` walks the hall-of-fame channel and extracts the link to the original message from each copy. It groups copies by original, keeps the newest and deletes the rest. Then it fetches the original: if it is gone, it removes its copies and its record, and if it exists, it fixes the count.
+To fix counts and find duplicates, `/resync` groups copies by original message. If the history is incomplete, it leaves the copies alone. With a complete history, it checks the original and the stored reference before removing duplicates. It removes copies of a deleted original only when Discord confirms the deletion and the server has enabled that setting. It skips ignored channels.
 
 That operation makes many Discord calls, and several servers may run it at once. So they share a global limiter of 8 requests per second, well below the API's global limit. A per-server lock also stops two reconciliations of the same channel from competing.
 
