@@ -23,7 +23,7 @@
 <path d="M391.0 188 L399.0 172" stroke="#9a968d" stroke-width="1.5"/>
 <text x="48" y="226" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#c6c2b8" text-anchor="start" letter-spacing="1.2">2025</text>
 <text x="296" y="226" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#c6c2b8" text-anchor="start" letter-spacing="1.2">2025</text>
-<text x="424" y="226" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#c6c2b8" text-anchor="start" letter-spacing="1.2">2026</text>
+<text x="450" y="226" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#c6c2b8" text-anchor="start" letter-spacing="1.2">2026</text>
 <text x="116" y="202" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#9a968d" text-anchor="start" letter-spacing="0">jun</text>
 <text x="180" y="202" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#9a968d" text-anchor="start" letter-spacing="0">jul</text>
 <text x="300" y="202" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#9a968d" text-anchor="start" letter-spacing="0">dic</text>
@@ -31,6 +31,7 @@
 <text x="588" y="202" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#9a968d" text-anchor="start" letter-spacing="0">jul</text>
 <text x="668" y="202" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#9a968d" text-anchor="start" letter-spacing="0">ago</text>
 <text x="828" y="202" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#9a968d" text-anchor="start" letter-spacing="0">oct</text>
+<text x="988" y="202" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#9a968d" text-anchor="start" letter-spacing="0">dic</text>
 <path d="M48 174 V124" stroke="#9a968d" stroke-width="1"/>
 <circle cx="48" cy="180" r="4" fill="#101113" stroke="#9a968d" stroke-width="1.5"/>
 <path d="M150 186 V236" stroke="#9a968d" stroke-width="1"/>
@@ -41,39 +42,39 @@
 <circle cx="442" cy="180" r="4" fill="#101113" stroke="#9a968d" stroke-width="1.5"/>
 <path d="M565 174 V124" stroke="#9a968d" stroke-width="1"/>
 <circle cx="565" cy="180" r="4" fill="#101113" stroke="#9a968d" stroke-width="1.5"/>
-<path d="M705 186 V236" stroke="#9a968d" stroke-width="1"/>
-<circle cx="705" cy="180" r="4" fill="#101113" stroke="#9a968d" stroke-width="1.5"/>
+<path d="M618 186 V236" stroke="#9a968d" stroke-width="1"/>
+<circle cx="618" cy="180" r="4" fill="#101113" stroke="#9a968d" stroke-width="1.5"/>
 <path d="M744 174 V124" stroke="#f2b62a" stroke-width="1"/>
 <circle cx="744" cy="180" r="6" fill="#f2b62a" stroke="#f2b62a" stroke-width="1.5"/>
-<path d="M912 186 V236" stroke="#9a968d" stroke-width="1"/>
-<circle cx="912" cy="180" r="4" fill="#101113" stroke="#9a968d" stroke-width="1.5"/>
-<path d="M987 174 V124" stroke="#f2b62a" stroke-width="1"/>
-<circle cx="987" cy="180" r="6" fill="#f2b62a" stroke="#f2b62a" stroke-width="1.5"/>
-<rect x="36" y="56" width="176" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
+<path d="M923 174 V124" stroke="#9a968d" stroke-width="1"/>
+<circle cx="923" cy="180" r="4" fill="#101113" stroke="#9a968d" stroke-width="1.5"/>
+<path d="M1033 186 V236" stroke="#f2b62a" stroke-width="1"/>
+<circle cx="1033" cy="180" r="6" fill="#f2b62a" stroke="#f2b62a" stroke-width="1.5"/>
+<rect x="36" y="56" width="168" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
 <text x="48" y="80" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.0 · 1 may</text>
 <text x="48" y="104" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Primera versión</text>
-<rect x="62.400000000000006" y="236" width="176" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
-<text x="74.4" y="260" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.1 · 19 jun</text>
-<text x="74.4" y="284" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Datos en la nube</text>
-<rect x="267.8709677419355" y="56" width="176" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
-<text x="279.8709677419355" y="80" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.2 · 30 dic</text>
-<text x="279.8709677419355" y="104" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Cliente de Supabase</text>
-<rect x="354.06451612903226" y="236" width="176" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
-<text x="366.06451612903226" y="260" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.3 · 8 may</text>
-<text x="366.06451612903226" y="284" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Rankings y auto-pin</text>
-<rect x="477.33333333333337" y="56" width="176" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
-<text x="489.33333333333337" y="80" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.4 · 24 jun</text>
-<text x="489.33333333333337" y="104" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Comando /resync</text>
-<rect x="617.2903225806451" y="236" width="176" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
-<text x="629.2903225806451" y="260" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.7 · 17 ago</text>
-<text x="629.2903225806451" y="284" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Rankings en la base</text>
-<rect x="656.0" y="56" width="176" height="68" rx="6" fill="#2b261c" stroke="#f2b62a" stroke-width="1.5"/>
-<text x="668.0" y="80" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#f2b62a" text-anchor="start" letter-spacing="0">v1.9 · 1 sep</text>
-<text x="668.0" y="104" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Dashboard con login</text>
-<rect x="824.0" y="236" width="176" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
-<text x="836.0" y="260" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.11 · 4 nov</text>
-<text x="836.0" y="284" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Estadísticas y /setup</text>
-<rect x="888" y="56" width="176" height="68" rx="6" fill="#2b261c" stroke="#f2b62a" stroke-width="1.5"/>
-<text x="900" y="80" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#f2b62a" text-anchor="start" letter-spacing="0">v1.13 · 2 dic</text>
-<text x="900" y="104" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Web pública y rituales</text>
+<rect x="66.4" y="236" width="168" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
+<text x="78.4" y="260" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.1 · 19 jun</text>
+<text x="78.4" y="284" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Datos en la nube</text>
+<rect x="271.8709677419355" y="56" width="168" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
+<text x="283.8709677419355" y="80" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.2 · 30 dic</text>
+<text x="283.8709677419355" y="104" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Comando /stats</text>
+<rect x="358.06451612903226" y="236" width="168" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
+<text x="370.06451612903226" y="260" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.3 · 8 may</text>
+<text x="370.06451612903226" y="284" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Rankings y auto-pin</text>
+<rect x="481.33333333333337" y="56" width="168" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
+<text x="493.33333333333337" y="80" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.4 · 24 jun</text>
+<text x="493.33333333333337" y="104" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Comando /resync</text>
+<rect x="533.5483870967741" y="236" width="168" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
+<text x="545.5483870967741" y="260" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.6 · 14 jul</text>
+<text x="545.5483870967741" y="284" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Web oficial</text>
+<rect x="660.0" y="56" width="168" height="68" rx="6" fill="#2b261c" stroke="#f2b62a" stroke-width="1.5"/>
+<text x="672.0" y="80" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#f2b62a" text-anchor="start" letter-spacing="0">v1.9 · 1 sep</text>
+<text x="672.0" y="104" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Dashboard con login</text>
+<rect x="838.6666666666666" y="56" width="168" height="68" rx="6" fill="#17181b" stroke="#3e3f40" stroke-width="1.5"/>
+<text x="850.6666666666666" y="80" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#9a968d" text-anchor="start" letter-spacing="0">v1.12 · 8 nov</text>
+<text x="850.6666666666666" y="104" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Logros por calaveras</text>
+<rect x="896" y="236" width="168" height="68" rx="6" fill="#2b261c" stroke="#f2b62a" stroke-width="1.5"/>
+<text x="908" y="260" font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#f2b62a" text-anchor="start" letter-spacing="0">v1.14 · 20 dic</text>
+<text x="908" y="284" font-family="'Hanken Grotesk','Mona Sans',Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#efebe2" text-anchor="start" letter-spacing="0">Guía de comandos</text>
 </svg>
