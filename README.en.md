@@ -79,7 +79,7 @@ To pin messages it also needs "Manage Messages" in the highlights channel. The i
 <details>
 <summary>Does it store my messages?</summary>
 
-The database stores server, channel, message and author identifiers, the skull count and the settings. The text and images of highlights stay on Discord. The dashboard can ask Discord for them to show a preview, only if you have access to that channel's history, and keeps it in memory for ten minutes at most. The details are in the [privacy policy](https://skullboard.vercel.app/privacy).
+The database stores server, channel, message and author identifiers, the skull count and the settings. The text and images of highlights stay on Discord. The dashboard can ask Discord for them to show a preview, only if you can read the history of the source channel or the highlights channel, and keeps it in memory for ten minutes at most. The details are in the [privacy policy](https://skullboard.vercel.app/privacy).
 </details>
 
 <details>

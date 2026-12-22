@@ -79,7 +79,7 @@ Para fijar mensajes necesita además «Gestionar mensajes» en el canal de desta
 <details>
 <summary>¿Guarda mis mensajes?</summary>
 
-La base de datos guarda identificadores de servidor, canal, mensaje y autor, el recuento de calaveras y los ajustes. El texto y las imágenes de los destacados siguen en Discord. El panel puede pedírselos a Discord para enseñar una vista previa, solo si tienes acceso al historial de ese canal, y la conserva en memoria diez minutos como máximo. Los detalles están en la [política de privacidad](https://skullboard.vercel.app/es/privacy).
+La base de datos guarda identificadores de servidor, canal, mensaje y autor, el recuento de calaveras y los ajustes. El texto y las imágenes de los destacados siguen en Discord. El panel puede pedírselos a Discord para enseñar una vista previa, solo si puedes leer el historial del canal de origen o del de destacados, y la conserva en memoria diez minutos como máximo. Los detalles están en la [política de privacidad](https://skullboard.vercel.app/es/privacy).
 </details>
 
 <details>
